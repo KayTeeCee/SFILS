@@ -10,7 +10,9 @@
 ## File information
 import_data.py - Imports the CSV data into the MongoDB database. Splits the original CSV into four collections of patrons, patron_activity, libraries, and patron_types for efficiency.
 It also cleans the data and creates indexes for faster access.
+
 main.py - Basic user interface that connects to our database to view library stats and update notification preferences. 
+
 queries.py - Runs queries that output the full stats by age range as well as total checkouts by patron type in descending order.
 
 ## Performance
